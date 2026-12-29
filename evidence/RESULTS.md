@@ -14,7 +14,7 @@
 | Full Android Gradle build | PASS | Gradle 8.11.1 / AGP 8.9.2 / Kotlin 2.1.20; :app:testDebugUnitTest and :app:assembleDebug succeeded, 11/11 JUnit tests passed again |
 | Debug APK verification | PASS | ZIP integrity, package metadata and APK signature v1/v2 verified; see android-gradle-build.log |
 | Physical Android wallet test | NOT RUN | ADB reported no attached devices; no physical device or wallet account accessible |
-| GitHub Actions | PENDING | Local Gradle and browser checks verified; remote CI must be verified separately |
+| GitHub Actions | BLOCKED BEFORE EXECUTION | [Run #1](https://github.com/kadaluarsa/aiconnect-android-session-lab/actions/runs/52560208220) reported account billing/spending-limit restrictions for both jobs; no tests executed on the hosted runners |
 
 **22 actual passing test cases**: 3 browser utility tests + 8 real SDK consumer integration tests in Chromium with a wallet fixture + 11 Kotlin/JVM tests. This is not proof of native runtime or real-wallet behavior. The follow-up additionally produced and cryptographically verified an installable-format debug APK; it has not been installed on a real device here.
 
@@ -37,4 +37,4 @@
 
 The source repository is ready for owner review and CI execution. **Not yet ready to claim end-to-end Android success or submit as a validated contribution.** Run the [physical device test matrix](DEVICE-TEST-PLAN.md) with the verified debug APK, verify remote CI, then share the reviewed independent repository. The third-party device observations are credited in POSTMORTEM.md.
 
-A private repository was created under the applicant's authenticated GitHub account as part of this iteration. No public release, upstream issue/PR or recruiter communication has been made.
+The private repository was created and source committed under the applicant's authenticated GitHub account. GitHub Actions run #1 started as a workflow but both jobs were prevented from starting by the explicit account payment/spending-limit annotation. This is not evidence of a source compilation or test failure on CI. Hosted CI has not yet passed. No account payment, visibility change, public release, upstream issue/PR or recruiter communication has been made.
