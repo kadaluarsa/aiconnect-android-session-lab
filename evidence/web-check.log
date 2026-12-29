@@ -1,0 +1,61 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> session-relay@0.1.0 check
+> npm test && npm run build && npm run test:e2e
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> session-relay@0.1.0 test
+> node --test tests/return-link.test.js
+
+✔ only fixed return route with valid attempt (21.192072ms)
+✔ missing, malformed, encoded extra parameters and duplicate attempts rejected (15.845491ms)
+✔ SDK landing fragment is never interpreted as a native attempt (3.202775ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1878.260455
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> session-relay@0.1.0 build
+> vite build
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 319 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   2.46 kB │ gzip:  1.08 kB
+dist/assets/index-BAZ4wbjy.css    1.40 kB │ gzip:  0.69 kB
+dist/assets/index-BM0UgTT5.js   107.05 kB │ gzip: 35.34 kB
+
+✓ built in 4.96s
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> session-relay@0.1.0 test:e2e
+> playwright test
+
+[WebServer] (node:136) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+[WebServer] (node:149) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 8 tests using 1 worker
+
+(node:170) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/session.spec.js:13:1 › actual SDK status, approval, streamed chat, disconnect; return URL is unchanged (6.5s)
+  ✓  2 tests/session.spec.js:30:1 › reload rechecks SDK; browser fixture restores approval without asserting native state (3.7s)
+  ✓  3 tests/session.spec.js:41:1 › declined approval never enables chat, still permits leaving (3.9s)
+  ✓  4 tests/session.spec.js:50:1 › revocation during a chat suppresses late text and final response (3.8s)
+  ✓  5 tests/session.spec.js:62:1 › explicit cancellation suppresses late results and does not resend (2.5s)
+  ✓  6 tests/session.spec.js:74:1 › no wallet: connection absent, no chat, valid return available (1.7s)
+  ✓  7 tests/session.spec.js:80:1 › forged query cannot create return link or wallet state (1.6s)
+  ✓  8 tests/session.spec.js:87:1 › provider link event changes browser state without any native navigation (1.5s)
+
+  8 passed (1.1m)

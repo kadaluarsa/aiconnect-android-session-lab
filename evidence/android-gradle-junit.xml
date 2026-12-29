@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="io.sessionlab.host.AttemptTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-29T15:58:44" time="0.034">
+  <properties />
+  <testcase name="expiredReturnRejectedAtBoundary" classname="io.sessionlab.host.AttemptTest" time="0.012" />
+  <testcase name="clockRollbackFailsClosed" classname="io.sessionlab.host.AttemptTest" time="0.0" />
+  <testcase name="returnWithoutAttemptIgnored" classname="io.sessionlab.host.AttemptTest" time="0.0" />
+  <testcase name="failedStartDoesNotLaunch" classname="io.sessionlab.host.AttemptTest" time="0.0" />
+  <testcase name="failedReturnPreservesPending" classname="io.sessionlab.host.AttemptTest" time="0.0" />
+  <testcase name="corruptRestoredAttemptIgnored" classname="io.sessionlab.host.AttemptTest" time="0.001" />
+  <testcase name="startPersistsBeforeReturn" classname="io.sessionlab.host.AttemptTest" time="0.0" />
+  <testcase name="oldAttemptDoesNotOverwriteNewAttempt" classname="io.sessionlab.host.AttemptTest" time="0.0" />
+  <testcase name="forgedExtraParametersCannotClaimApproval" classname="io.sessionlab.host.AttemptTest" time="0.016" />
+  <testcase name="replayDoesNotMutate" classname="io.sessionlab.host.AttemptTest" time="0.0" />
+  <testcase name="reconstructedCoordinatorRestoresPendingAndAcceptsReturn" classname="io.sessionlab.host.AttemptTest" time="0.0" />
+  </testsuite>

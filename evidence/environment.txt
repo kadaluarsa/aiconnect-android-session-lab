@@ -1,0 +1,8 @@
+v24.24.0
+11.21.3
+openjdk version "21.0.13.1" 2026-11-17
+OpenJDK Runtime Environment (build 21.0.13.1+2-1-deb13u1-Debian)
+OpenJDK 64-Bit Server VM (build 21.0.13.1+2-1-deb13u1-Debian, mixed mode, sharing)
+SDK 0.1.30 sha512-RBCXtrfOyahud2BCCNtFt0m+KTd6xtDwLCMjb9+mDeJt2yAZj8mxC5Ux1T4bR1Gs8mw5E7oKvh9yeBTAAmf+WA==
+Gradle distribution 8.11.1; embedded Kotlin compiler 2.0.20 (standalone source and JVM checks)
+Android SDK Platform 35 and AndroidX Browser 1.8.0 (standalone source check)

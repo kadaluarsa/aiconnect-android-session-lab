@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#112b33">
+  <title>Session Relay · AI Connect lifecycle lab</title>
+</head>
+<body>
+  <main>
+    <header><p class="eyebrow">ANDROID INTEGRATION LAB</p><h1>Session Relay</h1><p>Connect your AI account in this browser. Return to the Android host without implying that approval has transferred to it.</p></header>
+    <section aria-labelledby="connection-title">
+      <h2 id="connection-title">Browser connection</h2>
+      <div id="status" role="status" aria-live="polite">Checking wallet…</div>
+      <p id="detail"></p>
+      <div class="actions">
+        <button id="connect" hidden>Connect wallet</button>
+        <button id="handover" hidden>Use TensorPass</button>
+        <a id="install" hidden target="_blank" rel="noopener noreferrer">Get AI Wallet</a>
+        <button id="refresh" class="secondary">Recheck by reloading</button>
+        <button id="disconnect" hidden class="secondary">Disconnect</button>
+      </div>
+      <p id="notice" role="status" aria-live="polite"></p>
+    </section>
+    <section aria-labelledby="proof-title">
+      <h2 id="proof-title">Optional chat check</h2>
+      <p>Send one fixed, non-sensitive prompt through the currently connected AI account. This may consume your plan or credits. No automatic retry.</p>
+      <pre>Reply with a short sentence explaining why a browser callback is not proof of native authorization.</pre>
+      <button id="chat" disabled>Send test prompt</button>
+      <button id="cancel" hidden class="secondary">Cancel request</button>
+      <p id="response" role="status" aria-live="polite"></p>
+    </section>
+    <section aria-labelledby="return-title">
+      <h2 id="return-title">Return to Android host</h2>
+      <p id="return-detail"></p>
+      <a id="return" hidden class="return">Return to app</a>
+      <p class="small">A return link is a navigation hint, never an authorization receipt. The browser remains the source of its own connection state.</p>
+    </section>
+    <footer>Independent AI Connect SDK integration · no provider keys · no account credentials exchanged with the host</footer>
+  </main>
+  <script type="module" src="/web/main.js"></script>
+</body>
+</html>

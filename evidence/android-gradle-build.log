@@ -1,0 +1,47 @@
+Android Gradle build evidence — 2026-12-29
+Source code: initial checkpoint 27626d9; app source unchanged.
+Build command: gradle --no-daemon --max-workers=4 :app:testDebugUnitTest :app:assembleDebug
+Environment: Corretto JDK 21.0.13.1.2, verified Gradle 8.11.1 distribution, AGP 8.9.2, Kotlin 2.1.20, API 35 / build-tools 35.0.0.
+Only settings repository endpoints changed in temporary copy to loopback relay; HTTPS official upstream Maven sources.
+Selected actual Gradle output:
+> Task :app:packageDebugResources
+> Task :app:mergeDebugResources
+> Task :app:processDebugMainManifest
+> Task :app:compileDebugKotlin
+> Task :app:compileDebugKotlin
+> Task :app:compileDebugJavaWithJavac
+> Task :app:testDebugUnitTest
+> Task :app:packageDebug
+> Task :app:assembleDebug
+BUILD SUCCESSFUL in 16m 15s
+41 actionable tasks: 41 executed
+JUnit: 11 tests, 0 failures, 0 errors, 0 skipped (android-gradle-junit.xml).
+APK file SHA-256: 9432cf8d700fdd5c6f97cf4d9a633f606ff479016a479875292545e0a0668397
+Package: io.sessionlab.host; version 0.1.0; minSdk 23; targetSdk 35.
+ZIP integrity verified.
+APK signature verification:
+Verifies
+Verified using v1 scheme (JAR signing): true
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: C=US, O=Android, CN=Android Debug
+Signer #1 certificate SHA-256 digest: a820100326f1ce931159429527b1a45c86646d5c9b9fd5c64c7bcbe604ef2430
+Signer #1 certificate SHA-1 digest: 1a052714202cadfafb09373eff13692f879df540
+Signer #1 certificate MD5 digest: f1a17344a03d0daf6022180f88b58d89
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: bcc3356528c6393c2771679e1a437dc5e1b43c6651bcf0df93d88d21fc1b3491
+Signer #1 public key SHA-1 digest: b056089aa782ee97bb01eb4b94855f1c25abb154
+Signer #1 public key MD5 digest: 23b4179b28f2f8597bdd8e0c603226eb
+WARNING: META-INF/com/android/build/gradle/app-metadata.properties not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.annotation_annotation-experimental.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.browser_browser.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.core_core.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.interpolator_interpolator.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.lifecycle_lifecycle-runtime.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.versionedparcelable_versionedparcelable.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+ADB: no devices attached. No installation, real wallet approvals, or on-device process death were tested.
